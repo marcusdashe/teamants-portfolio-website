@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "An industrial background showing a mix of sectors like energy and construction.",
+      "imageUrl": "https://images.unsplash.com/photo-1764114235891-66ff86abaf87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aW5kdXN0cnklMjB0ZWNobm9sb2d5fGVufDB8fHx8MTc2NDI4NTgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industry technology"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A diverse team of professionals in a modern office, collaborating on a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1631203928521-bde1e727e8b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3NjQyMTk0OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team meeting"
+    }
+  ]
 }
